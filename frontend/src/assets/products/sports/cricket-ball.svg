@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="none">
+  <defs>
+    <linearGradient id="pbg-spt4" x1="0" y1="0" x2="256" y2="256" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#7F1D1D"/>
+      <stop offset="100%" stop-color="#0B1324"/>
+    </linearGradient>
+    <radialGradient id="glow-spt4" cx="50%" cy="46%" r="48%">
+      <stop offset="0%" stop-color="#EF4444" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#EF4444" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="256" height="256" rx="24" fill="url(#pbg-spt4)"/>
+  <rect width="256" height="256" rx="24" fill="url(#glow-spt4)"/>
+  <circle cx="128" cy="116" r="78" fill="#080F1E" fill-opacity="0.35" stroke="#EF4444" stroke-opacity="0.22" stroke-width="1.5"/>
+  <g transform="translate(128,116)">
+    <circle cx="0" cy="0" r="40" fill="#B91C1C" stroke="#FCA5A5" stroke-width="2.5"/>
+          <path d="M-26 -30 Q0 0 -26 30" stroke="#F8FAFC" stroke-width="2.5" stroke-dasharray="4 3" fill="none"/>
+          <path d="M-18 -34 Q8 0 -18 34" stroke="#F8FAFC" stroke-width="2.5" stroke-dasharray="4 3" fill="none"/>
+  </g>
+  <rect x="18" y="16" width="70" height="22" rx="11" fill="#080F1E" fill-opacity="0.72" stroke="#EF4444" stroke-opacity="0.55"/>
+  <text x="53" y="30.5" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="10" font-weight="700" fill="#F8FAFC">SPT-004</text>
+  <text x="128" y="226" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="700" fill="#F8FAFC">Cricket Ball</text>
+</svg>

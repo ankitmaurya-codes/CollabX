@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 180" fill="none">
+  <defs>
+    <linearGradient id="bg-canteen" x1="0" y1="0" x2="400" y2="180" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#7C2D12"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <pattern id="grid-canteen" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#F97316" stroke-opacity="0.09" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="400" height="180" fill="url(#bg-canteen)"/>
+  <rect width="400" height="180" fill="url(#grid-canteen)"/>
+  <circle cx="340" cy="30" r="90" fill="#F97316" fill-opacity="0.12"/>
+  
+      <g transform="translate(280,90)">
+        <circle cx="0" cy="0" r="38" fill="#F97316" fill-opacity="0.18" stroke="#FB923C" stroke-width="2.5"/>
+        <circle cx="0" cy="0" r="24" fill="none" stroke="#FDBA74" stroke-width="1.8" stroke-dasharray="4 4"/>
+        <path d="M-56 -28 V-4 M-62 -28 V-8 M-50 -28 V-8 M-56 -4 V32" stroke="#FDBA74" stroke-width="2.5" stroke-linecap="round"/>
+        <path d="M54 -28 V32 M54 -28 C64 -20 64 -2 54 2" stroke="#FDBA74" stroke-width="2.5" stroke-linecap="round"/>
+      </g>
+    
+  <rect x="24" y="28" width="110" height="22" rx="11" fill="#F97316" fill-opacity="0.2" stroke="#F97316" stroke-opacity="0.5"/>
+  <text x="79" y="42.5" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="9" font-weight="700" letter-spacing="1" fill="#F8FAFC">CAMPUS CANTEEN</text>
+  <text x="24" y="88" font-family="Inter, system-ui, sans-serif" font-size="20" font-weight="800" fill="#F8FAFC">DINING & HOSPITALITY</text>
+  <text x="24" y="112" font-family="Inter, system-ui, sans-serif" font-size="11" font-weight="500" fill="#CBD5E1">CollabX Smart Campus</text>
+  <line x1="24" y1="138" x2="112" y2="138" stroke="#F97316" stroke-width="3" stroke-linecap="round"/>
+</svg>

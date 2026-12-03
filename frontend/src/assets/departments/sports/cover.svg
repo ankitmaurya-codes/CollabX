@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 180" fill="none">
+  <defs>
+    <linearGradient id="bg-sports" x1="0" y1="0" x2="400" y2="180" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#78350F"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <pattern id="grid-sports" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#F59E0B" stroke-opacity="0.09" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="400" height="180" fill="url(#bg-sports)"/>
+  <rect width="400" height="180" fill="url(#grid-sports)"/>
+  <circle cx="340" cy="30" r="90" fill="#F59E0B" fill-opacity="0.12"/>
+  
+      <g transform="translate(280,92)">
+        <circle cx="-26" cy="4" r="34" fill="#F59E0B" fill-opacity="0.2" stroke="#FBBF24" stroke-width="2.5"/>
+        <polygon points="-26,-12 -14,-2 -19,12 -33,12 -38,-2" fill="#FBBF24" fill-opacity="0.5"/>
+        <path d="M22 -34 L54 -34 L48 6 C46 22 30 22 28 6 Z" fill="#F59E0B" fill-opacity="0.28" stroke="#FDE68A" stroke-width="2.5"/>
+        <rect x="33" y="18" width="10" height="16" fill="#FBBF24"/>
+        <rect x="22" y="34" width="32" height="7" rx="3" fill="#FBBF24"/>
+      </g>
+    
+  <rect x="24" y="28" width="110" height="22" rx="11" fill="#F59E0B" fill-opacity="0.2" stroke="#F59E0B" stroke-opacity="0.5"/>
+  <text x="79" y="42.5" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="9" font-weight="700" letter-spacing="1" fill="#F8FAFC">SPORTS DEPARTMENT</text>
+  <text x="24" y="88" font-family="Inter, system-ui, sans-serif" font-size="20" font-weight="800" fill="#F8FAFC">ATHLETICS & ARENA</text>
+  <text x="24" y="112" font-family="Inter, system-ui, sans-serif" font-size="11" font-weight="500" fill="#CBD5E1">CollabX Smart Campus</text>
+  <line x1="24" y1="138" x2="112" y2="138" stroke="#F59E0B" stroke-width="3" stroke-linecap="round"/>
+</svg>

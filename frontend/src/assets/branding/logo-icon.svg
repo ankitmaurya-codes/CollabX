@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="cxGradA" x1="8" y1="8" x2="56" y2="56" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3B82F6"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+    <linearGradient id="cxGradB" x1="56" y1="8" x2="8" y2="56" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#2563EB"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="16" fill="#0C1528" stroke="#1E293B" stroke-width="2"/>
+  <path d="M18 18L46 46" stroke="url(#cxGradA)" stroke-width="5.5" stroke-linecap="round"/>
+  <path d="M46 18L18 46" stroke="url(#cxGradB)" stroke-width="5.5" stroke-linecap="round"/>
+  <path d="M18 18H30M18 46H30M34 18H46M34 46H46" stroke="#38BDF8" stroke-opacity="0.35" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="18" cy="18" r="4.5" fill="#3B82F6" stroke="#F8FAFC" stroke-width="1.5"/>
+  <circle cx="46" cy="18" r="4.5" fill="#38BDF8" stroke="#F8FAFC" stroke-width="1.5"/>
+  <circle cx="18" cy="46" r="4.5" fill="#38BDF8" stroke="#F8FAFC" stroke-width="1.5"/>
+  <circle cx="46" cy="46" r="4.5" fill="#2563EB" stroke="#F8FAFC" stroke-width="1.5"/>
+  <circle cx="32" cy="32" r="5" fill="#F8FAFC"/>
+  <circle cx="32" cy="32" r="2.2" fill="#2563EB"/>
+</svg>

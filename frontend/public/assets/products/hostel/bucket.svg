@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="none">
+  <defs>
+    <linearGradient id="pbg-hst9" x1="0" y1="0" x2="256" y2="256" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#831843"/>
+      <stop offset="100%" stop-color="#0B1324"/>
+    </linearGradient>
+    <radialGradient id="glow-hst9" cx="50%" cy="46%" r="48%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="256" height="256" rx="24" fill="url(#pbg-hst9)"/>
+  <rect width="256" height="256" rx="24" fill="url(#glow-hst9)"/>
+  <circle cx="128" cy="116" r="78" fill="#080F1E" fill-opacity="0.35" stroke="#38BDF8" stroke-opacity="0.22" stroke-width="1.5"/>
+  <g transform="translate(128,116)">
+    <polygon points="-32,-20 32,-20 24,36 -24,36" fill="#38BDF8" fill-opacity="0.45" stroke="#BAE6FD" stroke-width="2.5"/>
+          <path d="M-30 -20 C-30 -44, 30 -44, 30 -20" stroke="#E2E8F0" stroke-width="3" fill="none"/>
+  </g>
+  <rect x="18" y="16" width="70" height="22" rx="11" fill="#080F1E" fill-opacity="0.72" stroke="#38BDF8" stroke-opacity="0.55"/>
+  <text x="53" y="30.5" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="10" font-weight="700" fill="#F8FAFC">HST-009</text>
+  <text x="128" y="226" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="700" fill="#F8FAFC">Utility Bucket</text>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="none">
+  <defs>
+    <linearGradient id="pbg-cmp9" x1="0" y1="0" x2="256" y2="256" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0C4A6E"/>
+      <stop offset="100%" stop-color="#0B1324"/>
+    </linearGradient>
+    <radialGradient id="glow-cmp9" cx="50%" cy="46%" r="48%">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="256" height="256" rx="24" fill="url(#pbg-cmp9)"/>
+  <rect width="256" height="256" rx="24" fill="url(#glow-cmp9)"/>
+  <circle cx="128" cy="116" r="78" fill="#080F1E" fill-opacity="0.35" stroke="#F59E0B" stroke-opacity="0.22" stroke-width="1.5"/>
+  <g transform="translate(128,116)">
+    <rect x="-30" y="-42" width="60" height="84" rx="8" fill="#1E293B" stroke="#38BDF8" stroke-width="2.5"/>
+          <polygon points="4,-22 -10,2 2,2 -4,24 12,-2 0,-2" fill="#F59E0B"/>
+  </g>
+  <rect x="18" y="16" width="70" height="22" rx="11" fill="#080F1E" fill-opacity="0.72" stroke="#F59E0B" stroke-opacity="0.55"/>
+  <text x="53" y="30.5" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="10" font-weight="700" fill="#F8FAFC">CMP-009</text>
+  <text x="128" y="226" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="700" fill="#F8FAFC">UPS Backup</text>
+</svg>

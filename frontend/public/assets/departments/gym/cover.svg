@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 180" fill="none">
+  <defs>
+    <linearGradient id="bg-gym" x1="0" y1="0" x2="400" y2="180" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#064E3B"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <pattern id="grid-gym" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#10B981" stroke-opacity="0.09" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="400" height="180" fill="url(#bg-gym)"/>
+  <rect width="400" height="180" fill="url(#grid-gym)"/>
+  <circle cx="340" cy="30" r="90" fill="#10B981" fill-opacity="0.12"/>
+  
+      <g transform="translate(275,90)" stroke="#10B981" stroke-width="4" fill="none">
+        <line x1="-80" y1="0" x2="80" y2="0" stroke="#A7F3D0" stroke-width="6" stroke-linecap="round"/>
+        <rect x="-72" y="-32" width="16" height="64" rx="4" fill="#10B981" fill-opacity="0.25"/>
+        <rect x="-52" y="-22" width="12" height="44" rx="3" fill="#34D399" fill-opacity="0.35"/>
+        <rect x="40" y="-22" width="12" height="44" rx="3" fill="#34D399" fill-opacity="0.35"/>
+        <rect x="56" y="-32" width="16" height="64" rx="4" fill="#10B981" fill-opacity="0.25"/>
+      </g>
+    
+  <rect x="24" y="28" width="110" height="22" rx="11" fill="#10B981" fill-opacity="0.2" stroke="#10B981" stroke-opacity="0.5"/>
+  <text x="79" y="42.5" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="9" font-weight="700" letter-spacing="1" fill="#F8FAFC">GYM DEPARTMENT</text>
+  <text x="24" y="88" font-family="Inter, system-ui, sans-serif" font-size="20" font-weight="800" fill="#F8FAFC">FITNESS & STRENGTH</text>
+  <text x="24" y="112" font-family="Inter, system-ui, sans-serif" font-size="11" font-weight="500" fill="#CBD5E1">CollabX Smart Campus</text>
+  <line x1="24" y1="138" x2="112" y2="138" stroke="#10B981" stroke-width="3" stroke-linecap="round"/>
+</svg>
